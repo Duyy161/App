@@ -1,0 +1,6 @@
+{
+  "name": "AniSchedule",
+  "description": "A productivity schedule planner with a cute, customizable anime chibi companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
